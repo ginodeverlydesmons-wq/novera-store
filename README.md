@@ -1,14 +1,34 @@
 # GLOBAL SUPPLY
 
-Vitrine premium de démonstration pour une boutique e-commerce généraliste.
+Vitrine e-commerce premium de démonstration, en HTML / CSS / JavaScript, conçue pour être publiée sur GitHub Pages.
+
+## Aperçu des fonctions
+- Interface responsive ordinateur / mobile
+- Navigation mobile et liens de collections
+- Filtres par univers, recherche et tri
+- Aperçu rapide des produits
+- Favoris et panier avec quantités
+- Sauvegarde locale du panier et des favoris dans le navigateur
+- États vides, notifications, commandes clavier et prise en compte de la réduction des animations
+- Métadonnées de partage et favicon
 
 ## Publication GitHub Pages
-Dans le dépôt : **Settings → Pages → Deploy from a branch → main → /(root) → Save**.
+Dans le dépôt : **Settings → Pages → Deploy from a branch → main → /(root) → Save**. Attendre la fin du déploiement dans l'onglet **Actions**.
 
-## À configurer avant une vraie ouverture
-- Remplacer les produits, images, prix et descriptions de démonstration par des offres vérifiées auprès des fournisseurs.
-- Ajouter les informations légales, CGV, politique de confidentialité, livraison et retours.
-- Connecter une solution de paiement et un système de commandes sécurisé.
-- Vérifier les délais, stocks, garanties et droits d'utilisation des visuels.
+## État actuel : prototype, pas une boutique ouverte
+Les produits, images, descriptions et prix affichés sont des exemples de présentation. Ils ne sont pas des offres commerciales vérifiées. Le panier et les favoris sont enregistrés uniquement dans le navigateur utilisé. Aucun compte client, stock réel, paiement, commande, expédition ou service après-vente n'est connecté.
 
-Le panier et les favoris fonctionnent localement dans cette maquette. Aucun paiement, compte client ou traitement réel de commande n'est activé.
+## Avant toute vente réelle
+1. Choisir les produits et vérifier l'identité, la fiabilité et les conditions des fournisseurs.
+2. Confirmer prix d'achat, frais, TVA applicable, délais, stock, suivi, garanties et retours.
+3. Utiliser uniquement des photos et textes dont les droits d'utilisation sont autorisés.
+4. Rédiger et faire vérifier les informations légales, CGV, politique de confidentialité, livraison et rétractation applicables.
+5. Connecter un backend sécurisé pour les commandes et une solution de paiement adaptée, sans stocker de données bancaires sur ce site.
+6. Tester le parcours complet sur mobile et ordinateur avant toute mise en ligne commerciale.
+
+## Fichiers
+- `index.html` : structure et contenu de la vitrine
+- `style.css` : identité visuelle et responsive
+- `script.js` : interactions de démonstration
+- `favicon.svg` : icône de l'onglet navigateur
+- `404.html` : page introuvable pour GitHub Pages
