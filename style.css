@@ -201,3 +201,73 @@ footer{padding:45px 8%;display:flex;align-items:center;justify-content:space-bet
 .install-link{border:1px solid var(--accent);background:var(--accent);color:white;padding:12px 17px;border-radius:30px;font-size:11px;font-weight:700;white-space:nowrap}
 .install-link:hover{background:#173f33}
 .mobile-nav .install-link{margin:12px 0 16px;padding:14px 18px;text-align:center;width:100%}
+
+
+/* GLOBAL SUPPLY — vraie boutique découverte, format mobile XXL */
+@media(max-width:650px){
+ .announcement{min-height:42px;padding:12px 10px;font-size:8px;letter-spacing:1.2px}
+ .header{height:86px;padding-inline:6%}
+ .brand{font-size:10px;letter-spacing:1.3px;gap:10px}
+ .brand-mark{width:41px;height:41px;font-size:17px}
+ .actions{gap:7px}
+ .icon-btn{font-size:20px;padding:9px}
+ .cart-button{padding:13px 15px;font-size:11px}
+ .hero{min-height:790px;padding:110px 8% 85px}
+ .hero h1{font-size:clamp(62px,15vw,82px);line-height:1.02;letter-spacing:-4px;margin:38px 0 30px}
+ .hero-copy{font-size:16px;line-height:2.05;max-width:350px;margin-bottom:46px}
+ .hero .eyebrow{font-size:10px;letter-spacing:2px}
+ .primary{padding:20px 23px;font-size:12px}
+ .hero-note{margin-top:95px;font-size:8px}
+ .hero-stamp{width:76px;height:76px;top:5%;right:7%}
+ .hero-index{bottom:28px;font-size:12px}
+ .trust{padding:42px 8%;gap:30px 18px}
+ .trust div{align-items:flex-start;gap:13px}
+ .trust b{font-size:13px}
+ .trust span{font-size:12px;line-height:1.7}
+ .section{padding:118px 7%}
+ .section-head{gap:25px;margin-bottom:50px}
+ .section-head h2{font-size:50px;line-height:1.12;letter-spacing:-2px}
+ .section-head>p{font-size:14px;line-height:2}
+ .category-grid{gap:28px}
+ .category{height:440px;padding:30px}
+ .category strong{font-size:40px;line-height:1.15}
+ .category span,.category i{font-size:10px}
+ .products{padding-top:120px;padding-bottom:125px}
+ .catalog-tools{gap:28px;margin-bottom:26px}
+ .filters{gap:12px;padding-bottom:13px}
+ .filter{padding:15px 20px;font-size:12px}
+ .sort-label{font-size:13px}
+ .sort-label select{padding:14px 32px 14px 15px;font-size:12px}
+ .results-count{font-size:12px;margin:12px 0 24px}
+ .product-grid{gap:64px}
+ .product-photo{aspect-ratio:1/1.05}
+ .product-tag{top:19px;left:19px;padding:11px 14px;font-size:10px}
+ .heart{width:46px;height:46px;top:17px;right:17px;font-size:22px}
+ .quick-trigger{left:16px;right:16px;bottom:16px;padding:17px;font-size:11px}
+ .product-info{padding:25px 4px 0}
+ .product-info small{font-size:10px;letter-spacing:1.8px}
+ .product-info h3{font-size:21px;line-height:1.4;margin:13px 0 20px}
+ .product-bottom b{font-size:17px}
+ .add{padding:16px 20px;font-size:11px}
+ .demo-note{font-size:11px;line-height:2.1;margin-top:52px;padding-top:28px}
+ .manifesto{padding:135px 8%}
+ .manifesto h2{font-size:clamp(47px,12vw,64px);line-height:1.14;margin:36px 0}
+ .manifesto>p:last-of-type{font-size:14px;line-height:2.1}
+ .faq{padding:115px 7%}
+ .faq-list summary{font-size:14px;padding:29px 4px;line-height:1.8}
+ .faq-list details p{font-size:13px;line-height:2.05;padding-bottom:28px}
+ .closing{padding:100px 8%;gap:38px}
+ .closing h2{font-size:34px;line-height:1.38}
+ footer{padding:50px 7%;gap:27px 18px;font-size:11px}
+ .drawer{padding:30px 24px}
+ .quick-view{padding:26px}
+ .quick-layout{gap:25px}
+ .quick-layout img{max-height:330px}
+ .search-panel{padding:34px 25px}
+}
+@media(max-width:380px){
+ .hero{min-height:750px}
+ .hero h1{font-size:58px}
+ .category{height:390px}
+ .section-head h2{font-size:45px}
+}
