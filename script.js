@@ -45,3 +45,35 @@ const menu=$("#menuBtn"),mobile=$("#mobileNav");menu.onclick=()=>{const open=mob
 document.addEventListener("keydown",e=>{if(e.key==="Escape"){closeDrawer();closeQuick();closeSearch();mobile.classList.remove("open");menu.setAttribute("aria-expanded","false")}});
 window.addEventListener("scroll",()=>{const max=document.documentElement.scrollHeight-window.innerHeight;$("#scrollProgress").style.width=(max>0?window.scrollY/max*100:0)+"%"},{passive:true});
 render();renderDrawer();
+
+
+/* Installation de GLOBAL SUPPLY comme application (PWA) */
+let deferredInstallPrompt = null;
+const installButtons = [document.querySelector("#installBtn"), document.querySelector("#installBtnMobile")].filter(Boolean);
+let installHelpTimer;
+function showInstallHelp(){
+  notify(/iphone|ipad|ipod/i.test(navigator.userAgent)
+    ? "Sur iPhone : touche Partager, puis « Sur l’écran d’accueil »."
+    : "Sur Android : ouvre le menu ⋮ du navigateur puis « Installer l’application » ou « Ajouter à l’écran d’accueil ».");
+}
+window.addEventListener("beforeinstallprompt", event => {
+  event.preventDefault();
+  deferredInstallPrompt = event;
+});
+window.addEventListener("appinstalled", () => {
+  deferredInstallPrompt = null;
+  notify("GLOBAL SUPPLY est installée !");
+});
+installButtons.forEach(button => button.addEventListener("click", async () => {
+  if (deferredInstallPrompt) {
+    deferredInstallPrompt.prompt();
+    const choice = await deferredInstallPrompt.userChoice;
+    if (choice && choice.outcome === "accepted") notify("Installation lancée !");
+    deferredInstallPrompt = null;
+  } else {
+    showInstallHelp();
+  }
+}));
+if ("serviceWorker" in navigator && location.protocol === "https:") {
+  window.addEventListener("load", () => navigator.serviceWorker.register("./sw.js").catch(() => {}));
+}
