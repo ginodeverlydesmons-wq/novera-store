@@ -271,3 +271,28 @@ footer{padding:45px 8%;display:flex;align-items:center;justify-content:space-bet
  .category{height:390px}
  .section-head h2{font-size:45px}
 }
+
+
+/* Ajustement demandé : catalogue mobile en 2 colonnes, avec davantage d'air */
+@media(max-width:650px){
+ .products{padding-left:5%;padding-right:5%;padding-top:112px;padding-bottom:120px}
+ .product-grid{grid-template-columns:repeat(2,minmax(0,1fr));column-gap:17px;row-gap:52px}
+ .product{min-width:0}
+ .product-photo{aspect-ratio: .78 / 1}
+ .product-info{padding:18px 2px 0}
+ .product-info small{font-size:8px;letter-spacing:1.2px;line-height:1.5}
+ .product-info h3{font-size:15px;line-height:1.45;min-height:44px;margin:9px 0 13px}
+ .product-bottom{align-items:flex-start;flex-direction:column;gap:12px}
+ .product-bottom b{font-size:15px}
+ .add{width:100%;min-height:44px;padding:12px 8px;font-size:9px}
+ .product-tag{top:10px;left:10px;padding:8px 9px;font-size:8px}
+ .heart{width:37px;height:37px;top:9px;right:9px;font-size:18px}
+ .quick-trigger{left:8px;right:8px;bottom:8px;padding:11px 6px;font-size:8px;letter-spacing:.3px}
+ .catalog-tools{gap:22px}
+ .section-head{margin-bottom:42px}
+}
+@media(max-width:370px){
+ .product-grid{column-gap:12px;row-gap:44px}
+ .product-info h3{font-size:14px}
+ .add{font-size:8px}
+}
