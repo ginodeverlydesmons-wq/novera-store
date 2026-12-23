@@ -197,3 +197,7 @@ footer{padding:45px 8%;display:flex;align-items:center;justify-content:space-bet
 }
 @media(max-width:380px){.header{padding-inline:4%}.brand{font-size:8px}.actions{gap:1px}.icon-btn{padding:6px}.cart-button{padding:10px}.hero h1{font-size:56px}.section{padding-inline:6%}.category{height:320px}}
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{scroll-behavior:auto!important;animation:none!important;transition:none!important}}
+
+.install-link{border:1px solid var(--accent);background:var(--accent);color:white;padding:12px 17px;border-radius:30px;font-size:11px;font-weight:700;white-space:nowrap}
+.install-link:hover{background:#173f33}
+.mobile-nav .install-link{margin:12px 0 16px;padding:14px 18px;text-align:center;width:100%}
