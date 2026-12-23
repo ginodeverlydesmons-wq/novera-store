@@ -296,3 +296,57 @@ footer{padding:45px 8%;display:flex;align-items:center;justify-content:space-bet
  .product-info h3{font-size:14px}
  .add{font-size:8px}
 }
+
+
+/* Nouvelle barre de navigation — plus sobre, plus lisible et moins encombrée */
+.announcement{display:none!important}
+.header{
+  height:104px;
+  padding:0 8%;
+  background:var(--bg);
+  border-bottom:1px solid rgba(36,91,75,.14);
+  box-shadow:0 8px 30px rgba(23,33,31,.035);
+}
+.brand{font-size:14px;letter-spacing:2px;gap:14px}
+.brand-mark{width:48px;height:48px;border-radius:12px;background:var(--ink);color:var(--lime);font-size:18px}
+.brand b{color:var(--ink)}
+.desktop-nav{align-items:center;gap:34px;font-size:12px}
+.desktop-nav a{padding:12px 0;position:relative}
+.desktop-nav a:after{content:"";position:absolute;left:0;right:100%;bottom:4px;height:2px;background:var(--accent);transition:right .25s}
+.desktop-nav a:hover:after{right:0}
+.install-link{border-radius:3px;padding:13px 18px;letter-spacing:.2px}
+.actions{gap:9px}
+.icon-btn{width:42px;height:42px;border:1px solid rgba(36,91,75,.2);border-radius:50%;font-size:19px}
+.icon-btn:hover{background:var(--lime);color:var(--ink)}
+.cart-button{border-radius:3px;padding:14px 20px;letter-spacing:.2px}
+@media(max-width:950px){
+  .header{height:92px;padding:0 5%}
+  .desktop-nav{gap:15px}
+}
+@media(max-width:650px){
+  .header{
+    height:82px;
+    top:0;
+    padding:0 6%;
+    background:var(--paper);
+    border-bottom:1px solid var(--line);
+    box-shadow:0 5px 22px rgba(23,33,31,.045);
+  }
+  .brand{font-size:10px;letter-spacing:1.35px;gap:10px}
+  .brand-mark{width:42px;height:42px;border-radius:11px;font-size:17px}
+  .brand b{color:var(--accent)}
+  .actions{gap:7px}
+  .icon-btn{width:38px;height:38px;padding:0;border-radius:50%;font-size:18px}
+  .cart-button{padding:12px 14px;border-radius:3px;font-size:10px}
+  .menu{font-size:20px}
+  .mobile-nav{top:82px;background:var(--paper);padding-left:8%;padding-right:8%}
+  .mobile-nav.open{max-height:300px;padding-top:16px;padding-bottom:20px}
+}
+@media(max-width:380px){
+  .header{padding-inline:4%}
+  .brand{font-size:9px;gap:8px}
+  .brand-mark{width:38px;height:38px}
+  .actions{gap:4px}
+  .icon-btn{width:35px;height:35px}
+  .cart-button{padding:11px 11px}
+}
