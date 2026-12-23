@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#11110f">
+<meta name="theme-color" content="#245b4b">
 <meta name="description" content="GLOBAL SUPPLY — une sélection premium d'objets utiles, d'accessoires et de découvertes pour le quotidien.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="GLOBAL SUPPLY — Curated essentials">
@@ -11,6 +11,8 @@
 <meta property="og:image" content="https://images.unsplash.com/photo-1490312278390-ab64016e0aa9?auto=format&fit=crop&w=1200&q=85">
 <title>GLOBAL SUPPLY — Curated essentials</title>
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="icon.svg">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -21,7 +23,7 @@
 <div class="announcement"><span>GOOD FINDS, BETTER DAYS</span><i>✳</i><span>GLOBAL SUPPLY</span><i>✳</i><span>DISCOVER SOMETHING NEW</span></div>
 <header class="header">
  <a class="brand" href="#" aria-label="GLOBAL SUPPLY, accueil"><span class="brand-mark">GS</span><span>GLOBAL <b>SUPPLY</b></span></a>
- <nav class="desktop-nav" aria-label="Navigation principale"><a href="#collections">Collections</a><a href="#selection">La sélection</a><a href="#about">Notre univers</a></nav>
+ <nav class="desktop-nav" aria-label="Navigation principale"><a href="#collections">Collections</a><a href="#selection">La sélection</a><a href="#about">Notre univers</a><button class="install-link" id="installBtn" type="button">Installer l’app ↗</button></nav>
  <div class="actions">
   <button id="searchBtn" class="icon-btn" aria-label="Rechercher">⌕</button>
   <button id="favBtn" class="icon-btn" aria-label="Afficher les favoris">♡ <small id="favCount">0</small></button>
@@ -29,7 +31,7 @@
   <button class="menu icon-btn" id="menuBtn" aria-label="Ouvrir le menu" aria-expanded="false">☰</button>
  </div>
 </header>
-<nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile"><a href="#collections">Collections</a><a href="#selection">La sélection</a><a href="#about">Notre univers</a></nav>
+<nav class="mobile-nav" id="mobileNav" aria-label="Navigation mobile"><a href="#collections">Collections</a><a href="#selection">La sélection</a><a href="#about">Notre univers</a><button class="install-link" id="installBtnMobile" type="button">Installer l’application ↗</button></nav>
 <main>
  <section class="hero">
   <div class="hero-image" aria-hidden="true"></div>
